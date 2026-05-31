@@ -33,6 +33,8 @@ else ()
     message(WARNING "OpenMP not found!")
 endif ()
 
+include_directories(/Users/ddur/VulkanSDK/1.3.283.0/macOS/include)
+
 add_subdirectory(libs)
 
 set(HEADERS
